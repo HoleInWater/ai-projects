@@ -1,0 +1,9 @@
+# Fishery Simulation Automation
+
+## Core Dependencies
+playwright>=1.40.0
+pandas>=2.0.0
+aiofiles>=23.0.0
+
+## Optional: For GUI (not implemented in v1)
+# tkinter (built-in on most systems)
